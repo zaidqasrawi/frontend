@@ -1,0 +1,115 @@
+{
+  "apiRoutes": [],
+  "htmlRoutes": [
+    {
+      "file": "./(tabs)/index.tsx",
+      "page": "/(tabs)/index",
+      "namedRegex": "^(?:/\\(tabs\\))?(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-45c3f4dbf1890a15c2c4fac233af05bd.js",
+          "/_expo/static/js/web/_layout-27bbe05c3ba6dcc367d29584c4b301c4.js",
+          "/_expo/static/js/web/index-b09ba9b85c64bd3b544ecc74bf8926d5.js"
+        ]
+      }
+    },
+    {
+      "file": "./(tabs)/squad.tsx",
+      "page": "/(tabs)/squad",
+      "namedRegex": "^(?:/\\(tabs\\))?/squad(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-45c3f4dbf1890a15c2c4fac233af05bd.js",
+          "/_expo/static/js/web/_layout-27bbe05c3ba6dcc367d29584c4b301c4.js",
+          "/_expo/static/js/web/squad-d21cd34cb505e00a036c1c5b008b5f71.js"
+        ]
+      }
+    },
+    {
+      "file": "./(tabs)/heatmap.tsx",
+      "page": "/(tabs)/heatmap",
+      "namedRegex": "^(?:/\\(tabs\\))?/heatmap(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-45c3f4dbf1890a15c2c4fac233af05bd.js",
+          "/_expo/static/js/web/_layout-27bbe05c3ba6dcc367d29584c4b301c4.js",
+          "/_expo/static/js/web/heatmap-a7964f030a8b2e30e6c317ba658e7f11.js"
+        ]
+      }
+    },
+    {
+      "file": "./(tabs)/devices.tsx",
+      "page": "/(tabs)/devices",
+      "namedRegex": "^(?:/\\(tabs\\))?/devices(?:/)?$",
+      "routeKeys": {},
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-45c3f4dbf1890a15c2c4fac233af05bd.js",
+          "/_expo/static/js/web/_layout-27bbe05c3ba6dcc367d29584c4b301c4.js",
+          "/_expo/static/js/web/devices-a11283db503998359d81f726c07f033d.js"
+        ]
+      }
+    },
+    {
+      "file": "expo-router/build/views/Sitemap.js",
+      "page": "/_sitemap",
+      "namedRegex": "^/_sitemap(?:/)?$",
+      "routeKeys": {},
+      "generated": true,
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-45c3f4dbf1890a15c2c4fac233af05bd.js"
+        ]
+      }
+    },
+    {
+      "file": "./player/[id].tsx",
+      "page": "/player/[id]",
+      "namedRegex": "^/player/(?<id>[^/]+?)(?:/)?$",
+      "routeKeys": {
+        "id": "id"
+      },
+      "assets": {
+        "css": [],
+        "js": [
+          "/_expo/static/js/web/_layout-45c3f4dbf1890a15c2c4fac233af05bd.js",
+          "/_expo/static/js/web/[id]-7f5cd9ac62d1da397876038c16e41ff6.js"
+        ]
+      }
+    }
+  ],
+  "notFoundRoutes": [
+    {
+      "file": "expo-router/build/views/Unmatched.js",
+      "page": "/+not-found",
+      "namedRegex": "^(?:/(?<notfound>.+?))?(?:/)?$",
+      "routeKeys": {
+        "notfound": "not-found"
+      },
+      "generated": true
+    }
+  ],
+  "redirects": [],
+  "rewrites": [],
+  "assets": {
+    "css": [],
+    "js": [
+      "/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js",
+      "/_expo/static/js/web/__common-e5d41c0bfbf58660d7d1d06ae6fa1c57.js",
+      "/_expo/static/js/web/entry-1e255c2393db33c06266d73eca40c399.js"
+    ],
+    "favicon": "/favicon.ico"
+  },
+  "rendering": {
+    "mode": "ssr",
+    "file": "_expo/server/render.js"
+  }
+}
